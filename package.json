@@ -43,7 +43,7 @@
     "node-fetch": "^2.6.7",
     "braces": "^3.0.3",
     "nth-check": "^2.0.1",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "micromatch": "^4.0.8",
     "chokidar": "^3.6.0",
     "highlight.js": "^11.11.1",
